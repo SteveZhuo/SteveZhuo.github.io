@@ -214,11 +214,33 @@ img.profile_img_top {
 }
 
 /*mobile mode*/
-@media only screen and (max-width: 480px) {
+/*@media only screen and (max-width: 480px) {
   .desktop {
       display: none;
   }
   .phone {
       display: table-cell;
+  }
+}*/
+
+@media only screen and (max-width: 480px) {
+  .desktop {
+    display: none;
+  }
+
+  a.phone {
+    display: block;
+    width: min(40vw, 160px);
+    margin: 16px auto 0;
+  }
+
+  img.profile_img_top {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+
+  td.profile_right {
+    padding-inline: 8px;
   }
 }
